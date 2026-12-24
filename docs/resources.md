@@ -5,6 +5,7 @@ nav_title: Resources
 
 ## Workshop materials
 
+- [Workshop slides](slides.md): the full slide deck
 - [Workshop demos](demo.md): step-by-step commands for all three demos
 - [`gender-dist` module](https://github.com/rokitalab/github-workshop/tree/main/materials/gender-dist): the example analysis files used in Demo 3
 
