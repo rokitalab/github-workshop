@@ -10,4 +10,6 @@ header_home:
   docs/HOME.md
 header_pages:
   - docs/setup_overview.md
+  - docs/slides.md
+  - docs/demo.md
   - docs/resources.md
