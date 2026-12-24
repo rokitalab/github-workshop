@@ -33,7 +33,7 @@ If you have already added an SSH key to GitHub, skip to the next section.
 
 ### Fork and clone the repository
 
-1. Go to the [pbta-genetic-ancestry repository](https://github.com/rjcorb/pbta-genetic-ancestry) and click **Fork** to create your own copy on GitHub. You will push changes to this copy in Demo 3.
+1. Go to the [pbta-genetic-ancestry repository](https://github.com/rokitalab/pbta-genetic-ancestry) and click **Fork** to create your own copy on GitHub. You will push changes to this copy in Demo 3.
 
 2. Navigate to the directory where you want to store the repository:
 
