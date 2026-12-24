@@ -5,7 +5,7 @@ nav_title: Setup
 
 Please complete all setup tasks __prior__ to the workshop, as we will not have time to go through installation steps and complete all goals of the workshop. 
 
-If you need any assistance with the installation, please contact Ryan Corbett (corbettr@chop.edu)<br><br>
+If you need any assistance with the installation, please contact Ryan Corbett (rcorbett@childrensnational.org)<br><br>
 
 
 ## Workshop software requirements
